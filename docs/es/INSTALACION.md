@@ -2,7 +2,7 @@
 
 ## 1. Instalar Gnome Studio
 
-1. Descarga `Gnome Studio_x.y.z_x64-setup.exe` de la [última versión](../../../../releases/latest).
+1. Descarga `GnomeStudio_x.y.z_x64-setup.exe` de la [última versión](../../../../releases/latest).
 2. Ábrelo. Windows puede mostrar «Windows protegió su PC» porque el instalador no está firmado: pulsa **Más información → Ejecutar de todas formas**.
 3. Sigue el asistente. Se instala solo para tu usuario y no pide permisos de administrador. Crea un acceso directo en el escritorio y en el menú Inicio.
 

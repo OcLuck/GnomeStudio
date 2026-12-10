@@ -37,7 +37,7 @@ Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los 
 
 ## Descargar
 
-Descarga el instalador `Gnome Studio_x.y.z_x64-setup.exe` de la [última versión](../../releases/latest).
+Descarga el instalador `GnomeStudio_x.y.z_x64-setup.exe` de la [última versión](../../releases/latest).
 
 - [Guía de instalación](docs/es/INSTALACION.md)
 - [Guía de uso](docs/es/USO.md)
