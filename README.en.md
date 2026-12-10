@@ -37,7 +37,7 @@ Made by [OcLuckTV](https://github.com/OcLuck). This repository holds the **insta
 
 ## Download
 
-Get `Gnome Studio_x.y.z_x64-setup.exe` from the [latest release](../../releases/latest).
+Get `GnomeStudio_x.y.z_x64-setup.exe` from the [latest release](../../releases/latest).
 
 - [Installation guide](docs/en/INSTALL.md)
 - [User guide](docs/en/USAGE.md)

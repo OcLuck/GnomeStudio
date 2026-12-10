@@ -4,7 +4,7 @@ The app's interface is in Spanish; button names are given in Spanish with their 
 
 ## 1. Install Gnome Studio
 
-1. Download `Gnome Studio_x.y.z_x64-setup.exe` from the [latest release](../../../../releases/latest).
+1. Download `GnomeStudio_x.y.z_x64-setup.exe` from the [latest release](../../../../releases/latest).
 2. Run it. Windows may show "Windows protected your PC" because the installer is not signed: click **More info → Run anyway**.
 3. Follow the wizard. It installs for your user only and needs no administrator rights. It adds a desktop and Start menu shortcut.
 
