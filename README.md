@@ -2,7 +2,7 @@
 
 **[English version](README.en.md)**
 
-Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical con tu personaje animado, saca clips de tus partidas y prepara tus directos con marcos, pantallas y alertas animadas. Todo en tu PC: tus vídeos, tu voz y tus claves no salen de él.
+Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical u horizontal con tu personaje animado, saca clips de tus partidas y prepara tus directos con marcos, pantallas y alertas animadas. Todo en tu PC: tus vídeos, tu voz y tus claves no salen de él.
 
 Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los **instaladores**, la documentación y las capturas; el código fuente es privado.
 
@@ -16,8 +16,8 @@ Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los 
 | **Editor de guiones** | Escribe o importa guiones. Un asistente de IA puede investigar el tema en internet y escribir un borrador que tú revisas y apruebas. |
 | **Voice Studio** | Convierte el guion en narración con tu voz clonada (VoiceBox): varias tomas por frase, eliges la mejor y se monta sola. |
 | **Visual Studio** | Genera fondos y escenas con IA en tu gráfica (ComfyUI). |
-| **Video Studio** | Monta el vídeo vertical (9:16) por escenas: tu personaje mueve la boca con la voz, con subtítulos y efectos. |
-| **Gnome Clipper** | Busca los mejores momentos de tus grabaciones de OBS (por volumen, por lo que se dice o por marcas que pones en directo con una tecla) y los exporta en vertical. Tu grabación original nunca se toca. |
+| **Video Studio** | Monta el vídeo vertical (9:16) u horizontal (16:9) por escenas: tu personaje mueve la boca con la voz, con subtítulos y efectos. |
+| **Gnome Clipper** | Busca los mejores momentos de tus grabaciones de OBS (por volumen, por lo que se dice o por marcas que pones en directo con una tecla) y los exporta en vertical u horizontal. Tu grabación original nunca se toca. |
 | **Analytics** | Estadísticas de YouTube, Twitch e Instagram, comparadas por cada 1.000 vistas, e ideas de contenido. |
 | **Stream Studio** | Marcos de cámara, barras, pantallas («Empezamos pronto»…) y alertas de Twitch animadas, con tu personaje o tus imágenes, sonidos y tu voz. Pixel art con IA y exportación a PNG o WebM transparente. Se añaden a OBS con un botón. |
 | **Conexiones** | Tus claves de APIs, guardadas cifradas en tu PC, cada una con su guía paso a paso. |
@@ -30,7 +30,7 @@ No hace falta usarlo todo. Al instalar eliges **Completo**, **Streamer** (solo S
 
 ![Elegir los módulos](screenshots/modules.png)
 
-**IA a tu elección:** local (gratis y privada, con Ollama), mixta (Claude investiga y contrasta fuentes; lo demás en tu PC) o comercial.
+**IA a tu elección:** local (gratis y privada, con Ollama), de pago (Claude, ChatGPT o Gemini) o una mezcla: cada papel del asistente (investigador, guionista, director creativo, revisor, ilustrador) puede usar una IA distinta, y ves cuánto cuesta más o menos cada vídeo.
 
 **Modo juego:** un botón pausa todo lo que usa la gráfica mientras juegas.
 
