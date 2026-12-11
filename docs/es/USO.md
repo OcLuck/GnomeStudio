@@ -1,6 +1,6 @@
 # Guía de uso
 
-El camino típico de un vídeo: **idea → guion → voz → vídeo**. Y aparte, **clips** de tus partidas.
+El camino típico de un vídeo: **idea → guion → voz → vídeo**. Y aparte, **clips** de tus partidas y los **recursos de tus directos**. Si solo usas algunos módulos (por ejemplo, la versión Streamer), ve directo a su apartado.
 
 Los botones **?** de la app explican al pasar el ratón las partes que no son obvias.
 
@@ -51,6 +51,19 @@ Cada clip que exportas o descartas enseña al Clipper qué tipo de momentos te g
 ## 7. Analiza tus redes
 
 En **Analytics**, conecta YouTube, Twitch o Instagram (con las claves de Conexiones) o importa un CSV. Verás las métricas de cada publicación por cada 1.000 vistas, para comparar vídeos justos, e ideas de contenido según lo que mejor funciona.
+
+## 8. Prepara tus directos
+
+En **Stream Studio**:
+
+1. En **Nuevo recurso**, elige qué crear (marco de cámara, barra inferior, pantalla completa o alertas de Twitch), ponle nombre, elige un estilo de partida (Arcano, RGB gamer, Oro del tesoro, Escarcha…) y pulsa **Crear**.
+2. Ajústalo con los controles: colores, velocidad, brillo, letra, textos… La **vista previa** se mueve igual que en el directo.
+3. Pulsa **Añadir a OBS** (con OBS abierto y su WebSocket activado) y aparece como Fuente de navegador. Si cambias algo en la app, cambia en OBS al momento.
+4. **Alertas:** conecta Twitch (ver la guía de instalación) y prueba cada alerta con su botón. Cada tipo tiene su texto (`{nombre}`, `{cantidad}`), su imagen, su sonido y, con VoiceBox, una frase con tu voz. La figura puede ser tu personaje, una imagen tuya o ninguna.
+5. **Pixel art:** describe lo que quieres (un icono, un botón, un adorno o un personaje) y la IA crea 4 versiones con fondo transparente. Puedes subir una imagen de referencia y elegir cuánto se parece.
+6. **Exportar:** cualquier recurso se puede guardar como PNG o como vídeo WebM con fondo transparente, para usarlo en otros programas.
+
+![Stream Studio](../../screenshots/stream.png)
 
 ## Mientras juegas
 

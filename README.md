@@ -2,7 +2,7 @@
 
 **[English version](README.en.md)**
 
-Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical con tu personaje animado y saca clips de tus partidas. Todo en tu PC: tus vídeos, tu voz y tus claves no salen de él.
+Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical con tu personaje animado, saca clips de tus partidas y prepara tus directos con marcos, pantallas y alertas animadas. Todo en tu PC: tus vídeos, tu voz y tus claves no salen de él.
 
 Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los **instaladores**, la documentación y las capturas; el código fuente es privado.
 
@@ -19,7 +19,16 @@ Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los 
 | **Video Studio** | Monta el vídeo vertical (9:16) por escenas: tu personaje mueve la boca con la voz, con subtítulos y efectos. |
 | **Gnome Clipper** | Busca los mejores momentos de tus grabaciones de OBS (por volumen, por lo que se dice o por marcas que pones en directo con una tecla) y los exporta en vertical. Tu grabación original nunca se toca. |
 | **Analytics** | Estadísticas de YouTube, Twitch e Instagram, comparadas por cada 1.000 vistas, e ideas de contenido. |
+| **Stream Studio** | Marcos de cámara, barras, pantallas («Empezamos pronto»…) y alertas de Twitch animadas, con tu personaje o tus imágenes, sonidos y tu voz. Pixel art con IA y exportación a PNG o WebM transparente. Se añaden a OBS con un botón. |
 | **Conexiones** | Tus claves de APIs, guardadas cifradas en tu PC, cada una con su guía paso a paso. |
+
+Explicación detallada de cada módulo, con capturas y lo que necesita: **[Los módulos](docs/es/MODULOS.md)**.
+
+## Elige qué instalar
+
+No hace falta usarlo todo. Al instalar eliges **Completo**, **Streamer** (solo Stream Studio y Analytics, mucho más ligera) o los módulos que quieras, y lo puedes cambiar después en Configuración sin perder nada.
+
+![Elegir los módulos](screenshots/modules.png)
 
 **IA a tu elección:** local (gratis y privada, con Ollama), mixta (Claude investiga y contrasta fuentes; lo demás en tu PC) o comercial.
 
@@ -33,20 +42,26 @@ Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los 
 | ![Editor de guiones](screenshots/scripts.png) Editor de guiones con IA | ![Voice Studio](screenshots/voice.png) Voice Studio |
 | ![Video Studio](screenshots/video.png) Video Studio | ![Gnome Clipper](screenshots/clipper.png) Gnome Clipper |
 | ![Visual Studio](screenshots/visual.png) Visual Studio | ![Analytics](screenshots/analytics.png) Analytics |
+| ![Stream Studio](screenshots/stream.png) Stream Studio | ![Alertas de Twitch](screenshots/stream-alerts.png) Alertas de Twitch |
+| ![Pantalla completa](screenshots/stream-screen.png) Pantalla «Empezamos pronto» | ![Versión Streamer](screenshots/modules-streamer-install.png) Versión Streamer: solo los programas que usa |
 | ![Conexiones](screenshots/connections.png) Conexiones | ![Configuración](screenshots/settings.png) Configuración |
 
 ## Descargar
 
-Descarga el instalador `GnomeStudio_x.y.z_x64-setup.exe` de la [última versión](../../releases/latest).
+Descarga el instalador de la [última versión](../../releases/latest):
+
+- `GnomeStudio_x.y.z_x64-setup.exe`: la versión completa.
+- `GnomeStudio-Streamer_x.y.z_x64-setup.exe`: la versión para streamers (solo Stream Studio y Analytics). Es el mismo programa: puedes activar los demás módulos cuando quieras.
 
 - [Guía de instalación](docs/es/INSTALACION.md)
 - [Guía de uso](docs/es/USO.md)
+- [Los módulos](docs/es/MODULOS.md)
 
 ## Requisitos
 
 - Windows 10 u 11 de 64 bits.
 - Recomendado: gráfica NVIDIA con 8 GB de memoria o más (para la voz, las imágenes y la IA local). Sin ella, la app funciona, pero esas partes van lentas o no están disponibles.
-- Unos 2 GB para la app y sus programas básicos; hasta 25 GB si instalas todo lo opcional con sus modelos.
+- Unos 2 GB para la app y sus programas básicos; hasta 25 GB si instalas todo lo opcional con sus modelos. La versión Streamer funciona solo con la app y OBS: el resto es opcional.
 
 ## Actualizaciones
 

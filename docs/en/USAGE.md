@@ -2,7 +2,7 @@
 
 The app's interface is in Spanish; button names are given in Spanish with their meaning.
 
-The typical path of a video: **idea → script → voice → video**. Separately, **clips** from your gameplay.
+The typical path of a video: **idea → script → voice → video**. Separately, **clips** from your gameplay and your **stream assets**. If you only use some modules (the Streamer edition, for example), jump to their section.
 
 The **?** buttons in the app explain the less obvious parts when you hover over them.
 
@@ -53,6 +53,19 @@ Every clip you export or discard teaches the Clipper which kind of moments you l
 ## 7. Analyze your channels
 
 In **Analytics**, connect YouTube, Twitch or Instagram (with the keys from Connections) or import a CSV. You see each post's metrics per 1,000 views, for fair comparisons, plus content ideas based on what works best.
+
+## 8. Prepare your streams
+
+In **Stream Studio**:
+
+1. In **Nuevo recurso** (New asset), choose what to create (camera frame, lower third, full screen or Twitch alerts), name it, pick a starting style (Arcano, RGB gamer, Oro del tesoro, Escarcha…) and click **Crear** (Create).
+2. Adjust it with the controls: colours, speed, glow, font, text… The **vista previa** (preview) moves exactly as it will on stream.
+3. Click **Añadir a OBS** (Add to OBS; OBS open with its WebSocket enabled) and it appears as a Browser Source. Change anything in the app and it changes in OBS instantly.
+4. **Alerts:** connect Twitch (see the installation guide) and test each alert with its button. Each type has its own text (`{nombre}` = name, `{cantidad}` = amount), image, sound and, with VoiceBox, a line in your voice. The figure can be your character, an image of yours or nothing.
+5. **Pixel art:** describe what you want (an icon, a button, a decoration or a character) and the AI makes 4 versions with a transparent background. You can upload a reference image and choose how closely to follow it.
+6. **Export:** any asset can be saved as PNG or as a WebM video with a transparent background, for use in other programs.
+
+![Stream Studio](../../screenshots/stream.png)
 
 ## While you play
 
