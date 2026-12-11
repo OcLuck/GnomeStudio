@@ -2,7 +2,7 @@
 
 **[Versión en español](README.md)**
 
-A **local** video production studio for gaming content creators, for Windows 11. Write the script, narrate it with your cloned voice, build a vertical video with your animated character, cut clips from your gameplay and prepare your streams with animated frames, screens and alerts. Everything runs on your PC: your videos, your voice and your keys never leave it.
+A **local** video production studio for gaming content creators, for Windows 11. Write the script, narrate it with your cloned voice, build a vertical or horizontal video with your animated character, cut clips from your gameplay and prepare your streams with animated frames, screens and alerts. Everything runs on your PC: your videos, your voice and your keys never leave it.
 
 Made by [OcLuckTV](https://github.com/OcLuck). This repository holds the **installers**, the documentation and the screenshots; the source code is private. The app's interface is in Spanish.
 
@@ -16,8 +16,8 @@ Made by [OcLuckTV](https://github.com/OcLuck). This repository holds the **insta
 | **Script editor** | Write or import scripts. An AI assistant can research the topic online and write a draft that you review and approve. |
 | **Voice Studio** | Turns the script into narration with your cloned voice (VoiceBox): several takes per sentence, you pick the best and it is assembled for you. |
 | **Visual Studio** | Generates backgrounds and scenes with AI on your graphics card (ComfyUI). |
-| **Video Studio** | Builds the vertical (9:16) video scene by scene: your character lip-syncs to the voice, with subtitles and effects. |
-| **Gnome Clipper** | Finds the best moments in your OBS recordings (by loudness, by what is said, or by markers you set live with a hotkey) and exports them as vertical clips. Your original recording is never modified. |
+| **Video Studio** | Builds the vertical (9:16) or horizontal (16:9) video scene by scene: your character lip-syncs to the voice, with subtitles and effects. |
+| **Gnome Clipper** | Finds the best moments in your OBS recordings (by loudness, by what is said, or by markers you set live with a hotkey) and exports them as vertical or horizontal clips. Your original recording is never modified. |
 | **Analytics** | YouTube, Twitch and Instagram stats, compared per 1,000 views, plus content ideas. |
 | **Stream Studio** | Animated camera frames, lower thirds, full screens ("Starting soon"…) and Twitch alerts, with your character or your images, sounds and your voice. AI pixel art and export to transparent PNG or WebM. Added to OBS with one click. |
 | **Connections** | Your API keys, stored encrypted on your PC, each with a step-by-step guide. |
@@ -30,7 +30,7 @@ You don't have to use everything. When installing, pick **Completo** (Full), **S
 
 ![Choosing modules](screenshots/modules.png)
 
-**AI your way:** local (free and private, with Ollama), mixed (Claude researches and cross-checks sources; everything else on your PC) or commercial.
+**AI your way:** local (free and private, with Ollama), paid (Claude, ChatGPT or Gemini) or a mix: each assistant role (researcher, writer, creative director, reviewer, illustrator) can use a different AI, and you see roughly what each video costs.
 
 **Game mode:** one button pauses everything that uses the graphics card while you play.
 

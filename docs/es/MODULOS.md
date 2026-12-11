@@ -25,7 +25,8 @@ Cada vídeo es un proyecto: dentro quedan sus guiones, sus audios, sus imágenes
 
 ### Editor de guiones
 Escribes o importas el texto que se va a narrar. Un asistente de IA puede investigar el tema en internet y escribir un borrador; tú lo revisas y lo apruebas antes de narrarlo. También revisa guiones (gancho, duración, títulos) y propone ideas a partir de tus estadísticas.
-**Necesita:** Ollama (IA en tu PC) o una clave de Claude (modo mixto o comercial). Sin ellos, el editor funciona igual sin el asistente.
+En Configuración repartes los papeles del asistente (investigador, guionista, director creativo, revisor e ilustrador) entre la IA de tu PC y una de pago: Claude, ChatGPT o Gemini. Cada papel puede usar una distinta, y la tarjeta te dice cuánto costará más o menos cada vídeo con los precios actuales, que se actualizan solos al abrir la app.
+**Necesita:** Ollama (IA en tu PC) o una clave de Claude, ChatGPT (OpenAI) o Gemini. Sin ellos, el editor funciona igual sin el asistente.
 
 ![Editor de guiones](../../screenshots/scripts.png)
 
@@ -36,19 +37,19 @@ Convierte el guion en narración con tu voz clonada. Genera varias tomas de cada
 ![Voice Studio](../../screenshots/voice.png)
 
 ### Visual Studio
-Genera fondos, escenas e ilustraciones con IA en tu gráfica, en el estilo que elijas (por ejemplo, pixel art). Lo que crea va a la Biblioteca para usarlo en tus vídeos.
-**Necesita:** ComfyUI y una gráfica NVIDIA.
+Genera fondos, escenas e ilustraciones con IA en tu gráfica, en el estilo que elijas (por ejemplo, pixel art). Lo que crea va a la Biblioteca para usarlo en tus vídeos. Si pones el papel de ilustrador en una IA de pago (ChatGPT o Gemini), también puedes generar imágenes sin gráfica, con su coste a la vista.
+**Necesita:** ComfyUI y una gráfica NVIDIA, o una clave de ChatGPT o Gemini para el ilustrador de pago.
 
 ![Visual Studio](../../screenshots/visual.png)
 
 ### Video Studio
-Monta el vídeo vertical (9:16) por escenas: tu personaje mueve la boca con la voz, con subtítulos, fondos, textos y efectos. La vista previa se actualiza al momento y sale un MP4 1080×1920 listo para TikTok, Shorts o Reels.
+Monta el vídeo por escenas, en vertical (9:16) u horizontal (16:9): tu personaje mueve la boca con la voz, con subtítulos, fondos, textos y efectos. La vista previa se actualiza al momento y sale un MP4 1080×1920 listo para TikTok, Shorts o Reels, o 1920×1080 para YouTube. Puedes cambiar el formato después sin perder nada.
 **Necesita:** FFmpeg, Node.js y el motor de vídeo (Remotion). Tu personaje se importa en la Primera configuración.
 
 ![Video Studio](../../screenshots/video.png)
 
 ### Gnome Clipper
-Busca los mejores momentos de tus grabaciones (gritos, risas, picos de volumen, lo que se dice o las marcas que pones en directo con **Ctrl+Alt+M**) y los exporta en vertical con tu cámara y el personaje reaccionando. Aprende de los clips que exportas o descartas. Tu grabación original nunca se toca.
+Busca los mejores momentos de tus grabaciones (gritos, risas, picos de volumen, lo que se dice o las marcas que pones en directo con **Ctrl+Alt+M**) y los exporta con el personaje reaccionando: en vertical, con tu cámara arriba y el juego abajo, o en horizontal, con la grabación entera. Aprende de los clips que exportas o descartas. Tu grabación original nunca se toca.
 **Necesita:** FFmpeg. Recomendado: Faster-Whisper y OBS (para las marcas en directo).
 
 ![Gnome Clipper](../../screenshots/clipper.png)

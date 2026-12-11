@@ -27,7 +27,8 @@ Each video is a project holding its scripts, audio, images and videos, so nothin
 
 ### Editor de guiones (Script editor)
 Write or import the text to narrate. An AI assistant can research the topic online and write a draft that you review and approve before narrating. It also reviews scripts (hook, length, titles) and suggests ideas from your stats.
-**Needs:** Ollama (AI on your PC) or a Claude key (mixed or commercial mode). Without them the editor works, without the assistant.
+In Settings you split the assistant's roles (researcher, writer, creative director, reviewer and illustrator) between the AI on your PC and a paid one: Claude, ChatGPT or Gemini. Each role can use a different one, and the card shows roughly what each video will cost at current prices, which update on their own when the app opens.
+**Needs:** Ollama (AI on your PC) or a Claude, ChatGPT (OpenAI) or Gemini key. Without them the editor works, without the assistant.
 
 ![Script editor](../../screenshots/scripts.png)
 
@@ -38,19 +39,19 @@ Turns the script into narration with your cloned voice. It makes several takes p
 ![Voice Studio](../../screenshots/voice.png)
 
 ### Visual Studio
-Generates backgrounds, scenes and illustrations with AI on your graphics card, in the style you choose (pixel art, for example). Results go to the Library for your videos.
-**Needs:** ComfyUI and an NVIDIA graphics card.
+Generates backgrounds, scenes and illustrations with AI on your graphics card, in the style you choose (pixel art, for example). Results go to the Library for your videos. If you give the illustrator role to a paid AI (ChatGPT or Gemini), you can also generate images without a graphics card, with the cost shown.
+**Needs:** ComfyUI and an NVIDIA graphics card, or a ChatGPT or Gemini key for the paid illustrator.
 
 ![Visual Studio](../../screenshots/visual.png)
 
 ### Video Studio
-Builds the vertical (9:16) video scene by scene: your character lip-syncs to the voice, with subtitles, backgrounds, text and effects. The preview updates instantly and you get a 1080×1920 MP4 ready for TikTok, Shorts or Reels.
+Builds the video scene by scene, vertical (9:16) or horizontal (16:9): your character lip-syncs to the voice, with subtitles, backgrounds, text and effects. The preview updates instantly and you get a 1080×1920 MP4 for TikTok, Shorts or Reels, or 1920×1080 for YouTube. You can change the format later without losing anything.
 **Needs:** FFmpeg, Node.js and the video engine (Remotion). Your character is imported in the first-run setup.
 
 ![Video Studio](../../screenshots/video.png)
 
 ### Gnome Clipper
-Finds the best moments in your recordings (shouts, laughs, volume peaks, what is said, or markers you set live with **Ctrl+Alt+M**) and exports them as vertical clips with your camera and the character reacting. It learns from the clips you export or discard. Your original recording is never modified.
+Finds the best moments in your recordings (shouts, laughs, volume peaks, what is said, or markers you set live with **Ctrl+Alt+M**) and exports them with the character reacting: vertical, with your camera on top and the game below, or horizontal, with the whole recording. It learns from the clips you export or discard. Your original recording is never modified.
 **Needs:** FFmpeg. Recommended: Faster-Whisper and OBS (for live markers).
 
 ![Gnome Clipper](../../screenshots/clipper.png)
