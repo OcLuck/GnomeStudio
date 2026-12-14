@@ -63,6 +63,7 @@ In **Conexiones** (Connections) you paste the keys for the services you want. Ea
 - **Tavily:** web search for the local AI. Free up to 1,000 searches a month.
 - **YouTube, Twitch, Instagram:** stats in Analytics.
 - **Twitch (live alerts):** with your Twitch application's ID and secret saved, go to Stream Studio, card **Twitch en directo** (Twitch live): copy the address shown, add it to your dev.twitch.tv application (OAuth Redirect URL) and click **Iniciar sesión en Twitch** (Sign in to Twitch).
+- **Buffer (publish to TikTok and X):** create a free account at buffer.com, connect your networks there and create a key at publish.buffer.com/settings/api with account, posts and assets permissions (`assets:write`). Gnome Studio never asks for your networks' passwords.
 - **OBS:** WebSocket password for live markers.
 
 Keys are stored encrypted with Windows data protection: only your Windows user can read them.

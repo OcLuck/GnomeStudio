@@ -50,11 +50,24 @@ In **Gnome Clipper**:
 
 Every clip you export or discard teaches the Clipper which kind of moments you like.
 
-## 7. Analyze your channels
+## 7. Publish your videos
+
+First connect Buffer (see the [installation guide](INSTALL.md)). In **Distribución** (Publishing):
+
+1. In **Bandeja** (Tray), pick an exported video or add an MP4 from the Library.
+2. Tick the networks, write each one's title, description and hashtags, and choose **Cuanto antes** (as soon as possible) or a day and time.
+3. Click **Añadir a la cola** (Add to queue). If the video or the text breaks a network's limits, it tells you what is wrong.
+4. In **Cola y calendario** (Queue and calendar), click **Aprobar** (Approve). Once the network returns the link it becomes "Publicado" (Published).
+
+Posts marked "Programado" (Scheduled) are published by Buffer even if your PC is off. Those still "En cola" (Queued) need Gnome Studio open.
+
+![Queue and calendar](../../screenshots/distribution-queue.png)
+
+## 8. Analyze your channels
 
 In **Analytics**, connect YouTube, Twitch or Instagram (with the keys from Connections) or import a CSV. You see each post's metrics per 1,000 views, for fair comparisons, plus content ideas based on what works best.
 
-## 8. Prepare your streams
+## 9. Prepare your streams
 
 In **Stream Studio**:
 

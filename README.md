@@ -2,7 +2,7 @@
 
 **[English version](README.en.md)**
 
-Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical u horizontal con tu personaje animado, saca clips de tus partidas y prepara tus directos con marcos, pantallas y alertas animadas. Todo en tu PC: tus vídeos, tu voz y tus claves no salen de él.
+Estudio de producción audiovisual **local** para creadores de contenido gaming, para Windows 11. Escribe el guion, narra con tu voz clonada, monta un vídeo vertical u horizontal con tu personaje animado, saca clips de tus partidas y prepara tus directos con marcos, pantallas y alertas animadas. Todo se hace en tu PC. Solo sale de él lo que tú decidas: los vídeos que publiques con Distribución y lo que envíes a una IA de pago.
 
 Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los **instaladores**, la documentación y las capturas; el código fuente es privado.
 
@@ -18,6 +18,7 @@ Creado por [OcLuckTV](https://github.com/OcLuck). Este repositorio contiene los 
 | **Visual Studio** | Genera fondos y escenas con IA en tu gráfica (ComfyUI). |
 | **Video Studio** | Monta el vídeo vertical (9:16) u horizontal (16:9) por escenas: tu personaje mueve la boca con la voz, con subtítulos y efectos. |
 | **Gnome Clipper** | Busca los mejores momentos de tus grabaciones de OBS (por volumen, por lo que se dice o por marcas que pones en directo con una tecla) y los exporta en vertical u horizontal. Tu grabación original nunca se toca. |
+| **Distribución** | Publica tus vídeos en TikTok y X con tu cuenta gratuita de Buffer: textos por red, calendario, aprobación manual y confirmación con el enlace. |
 | **Analytics** | Estadísticas de YouTube, Twitch e Instagram, comparadas por cada 1.000 vistas, e ideas de contenido. |
 | **Stream Studio** | Marcos de cámara, barras, pantallas («Empezamos pronto»…) y alertas de Twitch animadas, con tu personaje o tus imágenes, sonidos y tu voz. Pixel art con IA y exportación a PNG o WebM transparente. Se añaden a OBS con un botón. |
 | **Conexiones** | Tus claves de APIs, guardadas cifradas en tu PC, cada una con su guía paso a paso. |
@@ -44,6 +45,7 @@ No hace falta usarlo todo. Al instalar eliges **Completo**, **Streamer** (solo S
 | ![Visual Studio](screenshots/visual.png) Visual Studio | ![Analytics](screenshots/analytics.png) Analytics |
 | ![Stream Studio](screenshots/stream.png) Stream Studio | ![Alertas de Twitch](screenshots/stream-alerts.png) Alertas de Twitch |
 | ![Pantalla completa](screenshots/stream-screen.png) Pantalla «Empezamos pronto» | ![Versión Streamer](screenshots/modules-streamer-install.png) Versión Streamer: solo los programas que usa |
+| ![Distribución](screenshots/distribution.png) Distribución: preparar un vídeo | ![Cola y calendario](screenshots/distribution-queue.png) Distribución: cola y calendario |
 | ![Conexiones](screenshots/connections.png) Conexiones | ![Configuración](screenshots/settings.png) Configuración |
 
 ## Descargar

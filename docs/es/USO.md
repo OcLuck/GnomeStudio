@@ -48,11 +48,24 @@ En **Gnome Clipper**:
 
 Cada clip que exportas o descartas enseña al Clipper qué tipo de momentos te gustan.
 
-## 7. Analiza tus redes
+## 7. Publica tus vídeos
+
+Antes, conecta Buffer (ver la [guía de instalación](INSTALACION.md)). En **Distribución**:
+
+1. En **Bandeja**, elige un vídeo exportado o añade un MP4 de la Biblioteca.
+2. Marca las redes, escribe el título, la descripción y los hashtags de cada una, y elige **Cuanto antes** o un día y una hora.
+3. Pulsa **Añadir a la cola**. Si el vídeo o el texto no cumplen los límites de la red, te dice qué falla.
+4. En **Cola y calendario**, pulsa **Aprobar**. Cuando la red da el enlace, pasa a «Publicado».
+
+Lo «Programado» lo publica Buffer aunque apagues el PC. Lo que sigue «En cola» necesita Gnome Studio abierto.
+
+![Cola y calendario](../../screenshots/distribution-queue.png)
+
+## 8. Analiza tus redes
 
 En **Analytics**, conecta YouTube, Twitch o Instagram (con las claves de Conexiones) o importa un CSV. Verás las métricas de cada publicación por cada 1.000 vistas, para comparar vídeos justos, e ideas de contenido según lo que mejor funciona.
 
-## 8. Prepara tus directos
+## 9. Prepara tus directos
 
 En **Stream Studio**:
 

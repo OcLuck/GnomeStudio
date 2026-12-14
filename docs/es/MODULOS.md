@@ -54,6 +54,23 @@ Busca los mejores momentos de tus grabaciones (gritos, risas, picos de volumen, 
 
 ![Gnome Clipper](../../screenshots/clipper.png)
 
+### Distribución
+Publica tus vídeos en **TikTok** y **X** desde la app. Lo que exportas en Video Studio y Gnome Clipper aparece solo, y también puedes añadir un MP4 de la Biblioteca.
+
+- Eliges las redes una a una, cada una con su título, descripción, hashtags y contador de caracteres.
+- Fecha y hora por red, con calendario y cola.
+- Antes de publicar comprueba la duración, el tamaño, el formato y el texto, y evita que el mismo vídeo salga dos veces en la misma cuenta.
+- De fábrica, nada se publica hasta que pulsas **Aprobar**. Se puede cambiar en general o por proyecto.
+- Reintenta los fallos temporales y te avisa si algo necesita tu atención. Solo marca «Publicado» cuando tiene el enlace público.
+- No usa IA.
+
+Los vídeos que publicas se suben a Buffer, que los envía a cada red. YouTube e Instagram están pendientes.
+**Necesita:** FFmpeg y una cuenta de Buffer (la gratuita admite 3 canales y 10 publicaciones programadas por canal).
+
+![Distribución](../../screenshots/distribution.png)
+
+![Cola y calendario](../../screenshots/distribution-queue.png)
+
 ### Analytics
 Las estadísticas de YouTube, Twitch e Instagram (o de un CSV, por ejemplo de TikTok o Metricool) en un solo sitio, comparadas por cada 1.000 vistas para que la comparación sea justa. Con IA, te propone ideas según lo que mejor te funciona.
 **Necesita:** las claves de cada red en Conexiones, o un CSV. Opcional: Ollama para las ideas.
@@ -85,14 +102,14 @@ Instrucciones guardadas para el asistente de IA (por ejemplo, cómo se narran o 
 
 ## Qué programa usa cada módulo
 
-| Programa | Proyectos | Guiones | Voice | Visual | Video | Clipper | Analytics | Stream |
-|---|---|---|---|---|---|---|---|---|
-| FFmpeg | opcional | | **necesario** | opcional | **necesario** | **necesario** | | opcional |
-| Node.js y Remotion | | | | | **necesario** | | | opcional |
-| VoiceBox | | | opcional | | opcional | opcional | | opcional |
-| Faster-Whisper | | | recomendado | | recomendado | recomendado | | |
-| Ollama | opcional | opcional | | | | | opcional | opcional |
-| ComfyUI | | | | opcional | | | | opcional |
-| OBS Studio | | | | | | opcional | | recomendado |
+| Programa | Proyectos | Guiones | Voice | Visual | Video | Clipper | Distribución | Analytics | Stream |
+|---|---|---|---|---|---|---|---|---|---|
+| FFmpeg | opcional | | **necesario** | opcional | **necesario** | **necesario** | **necesario** | | opcional |
+| Node.js y Remotion | | | | | **necesario** | | | | opcional |
+| VoiceBox | | | opcional | | opcional | opcional | | | opcional |
+| Faster-Whisper | | | recomendado | | recomendado | recomendado | | | |
+| Ollama | opcional | opcional | | | | | | opcional | opcional |
+| ComfyUI | | | | opcional | | | | | opcional |
+| OBS Studio | | | | | | opcional | | | recomendado |
 
 En el paso **Instalar** de la Primera configuración solo salen los programas de los módulos que elegiste, y cada uno dice qué módulos lo usan.

@@ -56,6 +56,23 @@ Finds the best moments in your recordings (shouts, laughs, volume peaks, what is
 
 ![Gnome Clipper](../../screenshots/clipper.png)
 
+### Distribución (Publishing)
+Publishes your videos to **TikTok** and **X** from the app. Whatever you export in Video Studio and Gnome Clipper shows up on its own, and you can also add an MP4 from the Library.
+
+- Pick networks one by one, each with its own title, description, hashtags and character counter.
+- Date and time per network, with a calendar and a queue.
+- Before publishing it checks length, size, format and text, and stops the same video from going out twice on the same account.
+- By default nothing is published until you click **Aprobar** (Approve). You can change that globally or per project.
+- It retries temporary failures and tells you when something needs your attention. A post is only marked "Publicado" (Published) once it has its public link.
+- It doesn't use AI.
+
+The videos you publish are uploaded to Buffer, which sends them to each network. YouTube and Instagram are pending.
+**Needs:** FFmpeg and a Buffer account (the free one allows 3 channels and 10 scheduled posts per channel).
+
+![Publishing](../../screenshots/distribution.png)
+
+![Queue and calendar](../../screenshots/distribution-queue.png)
+
 ### Analytics
 YouTube, Twitch and Instagram stats (or a CSV, e.g. from TikTok or Metricool) in one place, compared per 1,000 views for fair comparisons. With AI, it suggests ideas based on what works best for you.
 **Needs:** each network's keys in Connections, or a CSV. Optional: Ollama for ideas.
@@ -87,14 +104,14 @@ Saved instructions for the AI assistant (for example, how your channel's videos 
 
 ## Which program each module uses
 
-| Program | Projects | Scripts | Voice | Visual | Video | Clipper | Analytics | Stream |
-|---|---|---|---|---|---|---|---|---|
-| FFmpeg | optional | | **required** | optional | **required** | **required** | | optional |
-| Node.js and Remotion | | | | | **required** | | | optional |
-| VoiceBox | | | optional | | optional | optional | | optional |
-| Faster-Whisper | | | recommended | | recommended | recommended | | |
-| Ollama | optional | optional | | | | | optional | optional |
-| ComfyUI | | | | optional | | | | optional |
-| OBS Studio | | | | | | optional | | recommended |
+| Program | Projects | Scripts | Voice | Visual | Video | Clipper | Publishing | Analytics | Stream |
+|---|---|---|---|---|---|---|---|---|---|
+| FFmpeg | optional | | **required** | optional | **required** | **required** | **required** | | optional |
+| Node.js and Remotion | | | | | **required** | | | | optional |
+| VoiceBox | | | optional | | optional | optional | | | optional |
+| Faster-Whisper | | | recommended | | recommended | recommended | | | |
+| Ollama | optional | optional | | | | | | optional | optional |
+| ComfyUI | | | | optional | | | | | optional |
+| OBS Studio | | | | | | optional | | | recommended |
 
 The **Instalar** (Install) step of the first-run setup only lists the programs of the modules you picked, and each one says which modules use it.

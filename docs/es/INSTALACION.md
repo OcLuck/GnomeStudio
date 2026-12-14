@@ -61,6 +61,7 @@ En **Conexiones** pegas las claves de los servicios que quieras usar. Cada tarje
 - **Tavily:** búsqueda web para la IA local. Gratis hasta 1.000 búsquedas al mes.
 - **YouTube, Twitch, Instagram:** estadísticas en Analytics.
 - **Twitch (alertas en directo):** con el ID y el secreto de tu aplicación de Twitch guardados, ve a Stream Studio, tarjeta **Twitch en directo**: copia la dirección que aparece, añádela en tu aplicación de dev.twitch.tv (URL de redirección OAuth) y pulsa **Iniciar sesión en Twitch**.
+- **Buffer (publicar en TikTok y X):** crea una cuenta gratis en buffer.com, conecta allí tus redes y crea una clave en publish.buffer.com/settings/api con permisos de cuenta, publicaciones y archivos (`assets:write`). Gnome Studio nunca te pide las contraseñas de tus redes.
 - **OBS:** contraseña del WebSocket para las marcas en directo.
 
 Las claves se guardan cifradas con la protección de Windows: solo tu usuario puede leerlas.
